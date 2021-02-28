@@ -1,6 +1,6 @@
 ## FormView是什么
 FormView是一款自定义表格。
-用户可以随心所欲的录入数据、增删行列、操作单元格。
+用户可以随心所欲的录入数据、增删行列、合并单元格等。
 ![录入数据](https://img-blog.csdnimg.cn/20210228113538781.gif#pic_center)
 ![操作行](https://img-blog.csdnimg.cn/20210228111023326.gif#pic_center)
 ![操作列](https://img-blog.csdnimg.cn/20210228105329200.gif#pic_center)
